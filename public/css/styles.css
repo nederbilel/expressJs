@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif; color: #222; background: #f9fafb; }
+.container { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+.navbar { background: #0d6efd; color: #fff; }
+.navbar .brand { font-weight: 600; color: #fff; text-decoration: none; }
+.navbar .container { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; }
+.nav-links { list-style: none; display: flex; gap: 16px; margin: 0; padding: 0; }
+.nav-links a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 6px; }
+.nav-links a:hover { background: rgba(255,255,255,0.2); }
+
+main.container { padding: 24px 16px; background: #fff; margin-top: 16px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+.footer { margin-top: 16px; padding: 16px 0; background: #f1f5f9; color: #444; }
+
+h1 { margin-top: 0; }
+section.closed { text-align: center; }
+
+.contact-form { display: grid; gap: 12px; max-width: 520px; }
+.contact-form label { display: grid; gap: 6px; }
+.contact-form input, .contact-form textarea { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+.contact-form button { background: #0d6efd; color: #fff; border: none; padding: 10px 14px; border-radius: 6px; cursor: pointer; }
+.contact-form button:hover { background: #0b5ed7; }
